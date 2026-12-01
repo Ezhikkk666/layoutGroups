@@ -30,7 +30,6 @@ public class LevelGenerator : MonoBehaviour
     {
         for (int i = 1; i <= totalLevels; i++)
         {
-            // Создаём уровень
             GameObject level = Instantiate(
                 levelButtonPrefab,
                 levelsContainer
@@ -40,7 +39,6 @@ public class LevelGenerator : MonoBehaviour
 
             bool isLocked = i >= firstLockedLevel;
 
-            // Номер уровня
             Transform numberObject =
                 level.transform.Find("LevelNumber");
 
@@ -56,7 +54,6 @@ public class LevelGenerator : MonoBehaviour
                 }
             }
 
-            // Звёзды
             Transform starsContainer =
                 level.transform.Find("StarsContainer");
 
@@ -64,7 +61,6 @@ public class LevelGenerator : MonoBehaviour
             {
                 starsContainer.gameObject.SetActive(true);
 
-                // Случайное количество звёзд от 0 до 3
                 int starCount = 0;
 
                 if (!isLocked)
@@ -101,7 +97,6 @@ public class LevelGenerator : MonoBehaviour
                 }
             }
 
-            // Замочек
             Transform lockObject =
                 level.transform.Find("LockIcon");
 
@@ -110,7 +105,6 @@ public class LevelGenerator : MonoBehaviour
                 lockObject.gameObject.SetActive(isLocked);
             }
 
-            // Блокировка кнопки
             Button button = level.GetComponent<Button>();
 
             if (button != null)

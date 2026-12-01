@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 81692318ff54cb24381688c9d52ce7f8
+guid: 95ff8866c8ca5624ba1e49352d2afa0e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 807838922804733302
-    second: foni-papik-pro-4qq9-p-kartinki-zamochek-na-prozrachnom-fone-2_0
+      213: 4244642742344095834
+    second: file_000000005fe0821098b7a79079e79024_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: foni-papik-pro-4qq9-p-kartinki-zamochek-na-prozrachnom-fone-2_0
+      name: file_000000005fe0821098b7a79079e79024_0
       rect:
         serializedVersion: 2
-        x: 239
+        x: 0
         y: 0
-        width: 424
-        height: 600
+        width: 1672
+        height: 941
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 675a28d5835063b00800000000000000
-      internalID: 807838922804733302
+      spriteID: a581cd7c51008ea30800000000000000
+      internalID: 4244642742344095834
       vertices: []
       indices: 
       edges: []
@@ -138,7 +138,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      foni-papik-pro-4qq9-p-kartinki-zamochek-na-prozrachnom-fone-2_0: 807838922804733302
+      file_000000005fe0821098b7a79079e79024_0: 4244642742344095834
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
